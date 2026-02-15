@@ -30,14 +30,4 @@ Musical Artist Milestones
 2026: Expanded digital presence across global databases including 
 Featured Covers: 
 
-* Musicbrainz 
-*  Wikidata 
-*  Wikialpha 
-
-**Social media** 
-
-* Instagram 
-* Thread
-* Twitter 
-* Medium
-* Crunchbase 
+* Musicbrainz 🎶
